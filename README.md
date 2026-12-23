@@ -13,12 +13,11 @@ O **Kromon Fonte** (antes **NEXO - Fonte**) tem aplicativo para Windows, Linux e
 
 ## O que o app faz
 
-- **Mídia.** Salve o vídeo ou só o áudio a partir do link. Dá para escolher a qualidade; no MP3 e no M4A entram capa, título e artista. Playlist avisa uma vez, no fim.
+- **Mídia.** Salve o vídeo ou só o áudio a partir do link. Dá para escolher a qualidade; no MP3 e no M4A entram capa, título e artista. Quando o link é de uma playlist, o app avisa uma vez, no fim.
 - **Documentos.** Ferramentas de PDF e arquivos, entre elas girar PDF, remover páginas, numerar páginas, imagem para PDF (JPG, PNG e HEIC), PDF para imagem, dividir, comprimir e compactar em ZIP.
-- **Conta Kromon.** No computador, você entra com a mesma conta que usa na web.
+- **Conta Kromon.** No computador, você entra com a mesma conta Kromon que usa na web e nos outros apps Kromon.
 - **Suporte.** Dá para abrir um chamado pelo próprio Fonte, com anexos, e acompanhar os chamados.
-
-No Chrome e no Edge, você escolhe uma pasta e os arquivos prontos vão direto para ela.
+- **Chrome e Edge.** Você escolhe uma pasta e os arquivos prontos vão direto para ela.
 
 ## Download
 
@@ -29,11 +28,11 @@ Abra a [última versão](https://github.com/RodrigoFlawkes/kromon-fonte-atualiza
 | Windows | [`Kromon-Fonte-Setup-1.0.14.exe`](https://github.com/RodrigoFlawkes/kromon-fonte-atualizacoes/releases/download/v1.0.14/Kromon-Fonte-Setup-1.0.14.exe) | Instalador para o dia a dia. Nas próximas versões, o nome segue `Kromon-Fonte-Setup-<versão>.exe`. |
 | Linux (Ubuntu) | [`Kromon-Fonte-1.0.14-amd64.deb`](https://github.com/RodrigoFlawkes/kromon-fonte-atualizacoes/releases/download/v1.0.14/Kromon-Fonte-1.0.14-amd64.deb) | Pacote recomendado. A atualização pede a senha de administrador. |
 | Linux | [`Kromon-Fonte-1.0.14-x86_64.AppImage`](https://github.com/RodrigoFlawkes/kromon-fonte-atualizacoes/releases/download/v1.0.14/Kromon-Fonte-1.0.14-x86_64.AppImage) | Precisa do pacote `libfuse2t64`. |
-| Android | [`Kromon-Fonte-1.0.14.apk`](https://github.com/RodrigoFlawkes/kromon-fonte-atualizacoes/releases/download/v1.0.14/Kromon-Fonte-1.0.14.apk) | O APK aparece na página da versão quando é publicado (`Kromon-Fonte-<versão>.apk`). |
+| Android | [`Kromon-Fonte-1.0.14.apk`](https://github.com/RodrigoFlawkes/kromon-fonte-atualizacoes/releases/download/v1.0.14/Kromon-Fonte-1.0.14.apk) | O APK da 1.0.14 está nesta página. Nas próximas versões, o arquivo segue `Kromon-Fonte-<versão>.apk` e só aparece depois de publicado. |
 
 O instalador com `teste` no nome (`Kromon-Fonte-teste-Setup-<versão>.exe`) é só para testes e não entra com a sua conta.
 
-Os arquivos `latest.yml`, `latest-linux.yml`, `teste.yml` e `*.blockmap` servem ao atualizador do app. Os ZIPs da release [`ferramentas-1`](https://github.com/RodrigoFlawkes/kromon-fonte-atualizacoes/releases/tag/ferramentas-1) (Ghostscript e LibreOffice) são baixados pelo próprio Fonte na primeira vez que uma ferramenta de Documentos precisa deles; não é para instalar à mão.
+Os arquivos `latest.yml`, `latest-linux.yml`, `teste.yml` e `*.blockmap` servem ao atualizador do app. Os ZIPs da release [`ferramentas-1`](https://github.com/RodrigoFlawkes/kromon-fonte-atualizacoes/releases/tag/ferramentas-1) (Ghostscript e LibreOffice) são baixados pelo próprio Fonte na primeira vez que uma ferramenta de Documentos precisa deles; você não precisa instalá-los.
 
 ## Atualizações
 
