@@ -16,7 +16,6 @@ O **Kromon Fonte** (antes **NEXO - Fonte**) tem aplicativo para Windows, Linux e
 - **Mídia.** Salve o vídeo ou só o áudio a partir do link. Dá para escolher a qualidade; no MP3 e no M4A entram capa, título e artista. Quando o link é de uma playlist, o app avisa uma vez, no fim.
 - **Documentos.** Ferramentas de PDF e arquivos, entre elas girar PDF, remover páginas, numerar páginas, imagem para PDF (JPG, PNG e HEIC), PDF para imagem, dividir, comprimir e compactar em ZIP.
 - **Conta Kromon.** No computador, você entra com a mesma conta Kromon que usa na web e nos outros apps Kromon.
-- **Suporte.** Dá para abrir um chamado pelo próprio Fonte, com anexos, e acompanhar os chamados.
 - **Chrome e Edge.** Você escolhe uma pasta e os arquivos prontos vão direto para ela.
 
 ## Download
